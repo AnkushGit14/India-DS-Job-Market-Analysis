@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Which Data Roles Pay the Most? How Is Remote Work Evolving? What Should You Learn?</strong><br>
-  <em>9,355 real salary records across 70 countries â€” verified & reproducible</em>
+  <em>9,355 real salary records across 70 countries - verified & reproducible</em>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 > 3. *Is remote work declining post-pandemic, and does it pay differently?*
 > 4. *Which countries and job categories are growing fastest?*
 
-**Data Source:** [Jobs in Data â€” Kaggle](https://www.kaggle.com/datasets/hummaamqaasim/jobs-in-data) â€” 9,355 verified salary records (2020â€“2023), publicly downloadable and fully reproducible.
+**Data Source:** [Jobs in Data - Kaggle](https://www.kaggle.com/datasets/hummaamqaasim/jobs-in-data) - 9,355 verified salary records (2020 - 2023), publicly downloadable and fully reproducible.
 
 ---
 
@@ -36,7 +36,7 @@
 | Metric | Value |
 |--------|-------|
 | Total Records | **9,355** |
-| Period | **2020â€“2023** |
+| Period | **2020 - 2023** |
 | Unique Job Titles | **125** |
 | Countries | **70** |
 | Global Median Salary | **$143,000 USD** |
@@ -46,14 +46,14 @@
 
 ---
 
-## Analysis Deep-Dive
+## 🔍 Analysis Deep-Dive
 
 ### 1. Market Overview
 
 <p align="center"><img src="images/01_market_overview.png" alt="Market Overview" width="800"/></p>
 
 - Job postings have grown massively year over year, with 2023 showing the highest volume
-- **Senior roles dominate** the market â€” reflecting the maturity of the field
+- **Senior roles dominate** the market - reflecting the maturity of the field
 - **Full-time employment** is overwhelmingly the norm (99%+)
 - Remote and In-person work are roughly balanced, with Hybrid growing
 
@@ -61,7 +61,7 @@
 
 <p align="center"><img src="images/02_salary_analysis.png" alt="Salary Analysis" width="800"/></p>
 
-- Global median salary is **$143K** â€” the data science field remains highly compensated
+- Global median salary is **$143K** - the data science field remains highly compensated
 - **Massive experience :** Executives earn 2x+ what Entry-level roles pay
 - Median salaries have trended upward from 2020 to 2023
 - Work setting shows surprisingly small salary gaps between Remote and In-person
@@ -100,7 +100,7 @@
 
 ## Reproducibility
 
-> **Every number in this project is verifiable.** Download the same dataset from Kaggle and run the script â€” you'll get identical results.
+> **Every number in this project is verifiable.** Download the same dataset from Kaggle and run the script - you'll get identical results.
 
 ```bash
 git clone https://github.com/AnkushGit14/DS-Job-Market-Analysis.git
@@ -111,27 +111,27 @@ cd notebooks && python job_market_analysis.py
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 DS-Job-Market-Analysis/
-â”œâ”€â”€ data/
-â”‚   â””â”€â”€ jobs_in_data.csv                 # 9,355 records from Kaggle
-â”œâ”€â”€ notebooks/
-â”‚   â””â”€â”€ job_market_analysis.py           # Complete EDA (generates all charts)
-â”œâ”€â”€ sql/
-â”‚   â””â”€â”€ job_market_queries.sql           # Analytical SQL queries
-â”œâ”€â”€ images/
-â”‚   â”œâ”€â”€ 01_market_overview.png
-â”‚   â”œâ”€â”€ 02_salary_analysis.png
-â”‚   â”œâ”€â”€ 03_top_paying_roles.png
-â”‚   â”œâ”€â”€ 04_job_categories.png
-â”‚   â”œâ”€â”€ 05_geographic_analysis.png
-â”‚   â””â”€â”€ 06_remote_trends.png
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
+├── data/
+│‚   └── jobs_in_data.csv                 # 9,355 records from Kaggle
+├── notebooks/
+│‚   └── job_market_analysis.py           # Complete EDA (generates all charts)
+├── sql/
+│‚   └── job_market_queries.sql           # Analytical SQL queries
+├── images/
+│‚   ├── 01_market_overview.png
+│‚   ├── 02_salary_analysis.png
+│‚   ├── 03_top_paying_roles.png
+│‚   ├── 04_job_categories.png
+│‚   ├── 05_geographic_analysis.png
+│‚   └── 06_remote_trends.png
+├── .gitignore
+├── requirements.txt
+├── LICENSE
+└── README.md
 ```
 
 ---
@@ -145,14 +145,14 @@ DS-Job-Market-Analysis/
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-**Ankush Kumar Jaiswal** â€” NIT Raipur | Data Analyst
+**Ankush Kumar Jaiswal** - NIT Raipur | Data Analyst
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ankush-jaiswal-nitrr/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github)](https://github.com/AnkushGit14)
 
 ---
 
-## License
+## 📄 License
 MIT License
